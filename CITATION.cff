@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+title: "LogLearners: Identifying Compromised AI Functions in Serverless Systems"
+message: "If you use this software or dataset, please cite the paper below."
+type: software
+authors:
+  - family-names: "Bhutto"
+    given-names: "Adil Bin"
+    email: "adilbb@cs.umu.se"
+    affiliation: "Umeå University"
+  - family-names: "Elmroth"
+    given-names: "Erik"
+    email: "elmroth@cs.umu.se"
+    affiliation: "Umeå University"
+  - family-names: "Bhuyan"
+    given-names: "Monowar"
+    email: "monowar@cs.umu.se"
+    affiliation: "Umeå University"
+repository-code: "https://github.com/binbhutto/logLearners"
+doi: "10.5281/zenodo.18717605"
+license: MIT
+keywords:
+  - serverless
+  - function-as-a-service
+  - system calls
+  - intrusion detection
+  - machine learning
+  - security
+preferred-citation:
+  type: conference-paper
+  title: "LogLearners: Identifying Compromised AI Functions in Serverless Systems"
+  authors:
+    - family-names: "Bhutto"
+      given-names: "Adil Bin"
+    - family-names: "Elmroth"
+      given-names: "Erik"
+    - family-names: "Bhuyan"
+      given-names: "Monowar"
+  collection-title: "IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing (CCGrid)"
+  year: 2026
+  publisher:
+    name: "IEEE"
+  # Uncomment and fill in after camera-ready publication:
+  # doi: "10.1109/CCGrid.2026.FIXME"
+  # month: FIXME
+  # start: FIXME
+  # end: FIXME

@@ -1,0 +1,22 @@
+# Core data science
+numpy
+pandas
+scikit-learn
+xgboost
+
+# Deep learning
+torch
+torchvision
+torch-geometric
+
+# NLP embeddings (used for parameter feature extraction)
+sentence-transformers
+
+# Visualization
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+PyYAML
+jupyter
